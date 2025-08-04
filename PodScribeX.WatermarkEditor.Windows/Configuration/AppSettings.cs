@@ -21,7 +21,7 @@ namespace PodScribeX.WatermarkEditor.Windows.Configuration
         
         // UI settings
         public const int DEFAULT_FORM_WIDTH = 900;
-        public const int DEFAULT_FORM_HEIGHT = 700;
+        public const int DEFAULT_FORM_HEIGHT = 500;
         public const int DEFAULT_PREVIEW_SIZE = 200;
     }
 }
