@@ -1,7 +1,7 @@
 # PodScribeX Watermark Solution
 
 A complete C#/.NET solution for adding watermarks to images with both command-line and desktop interfaces.
-
+check the blog here: https://wellrounded.engineer/building-a-professional-image-watermarking-solution-with-c-and-net/
 ## Overview
 
 This solution provides two ways to watermark your images:
